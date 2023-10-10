@@ -3,17 +3,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
     <link rel="stylesheet" href="RoboDogLooks.css">
 </head>
 <body>
-    <nav>
-        <a href="index.html">Home</a>
-        <a href="turnOn.html">Turn on the Dog</a>
-        <a href="connectTo.html">Connect to the Dog</a>
-        <a href="loginInfo.html">Login Info</a>
-        <a href="links.html">Links</a>
-    </nav>
     <h1>Connecting To Dog</h1>
     <h2>How to Connect to Dog Wired</h2>
     <ol>
