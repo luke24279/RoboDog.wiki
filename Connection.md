@@ -26,6 +26,8 @@
         - First, you would type cd Documents, assuming that you change the directory as soon as you open command prompt. (Otherwise, you would click on the top bar in file explorer to highlight the directory, ctrl+c to copy, and right click on the command prompt to paste.)
 <br>
         - Then, after pressing enter on the keyboard, you would type "pscp index.html pi@192.167.24.3/home/pi"
+<br>
+        - You should be able to see your file in the raspberry pi by typing "ls" in the terminal
     </ol>
 </body>
 </html>
