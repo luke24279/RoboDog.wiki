@@ -41,7 +41,7 @@
         <li>Email
             <ul>
                 <li>email: robodog@gmail.com</li>
-                <li>Password: P@ssw0rd (this password is incorrect)</li>
+                <li>Password: P@ssw0rd (this password is also incorrect)</li>
             </ul>
         </li>
         <br>
