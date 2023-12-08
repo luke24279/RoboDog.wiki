@@ -20,7 +20,7 @@
         <li>Wifi
             <ul>
                 <li>Name: roboNet</li>
-                <li>Password: Tech2110$</li>
+                <li>Password: Tech2110$ (this password doesn't work)</li>
             </ul>
         </li>
         <br>
@@ -41,7 +41,7 @@
         <li>Email
             <ul>
                 <li>email: robodog@gmail.com</li>
-                <li>Password: P@ssw0rd (this password is also incorrect)</li>
+                <li>Password: P@ssw0rd (this password also doesn't work)</li>
             </ul>
         </li>
         <br>
