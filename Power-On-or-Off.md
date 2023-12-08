@@ -15,7 +15,7 @@
     <h1>Turn Off Dog</h1>
     <ol>
         <li>Have the dog lie down on its chest, like it was when you were turning it on, before turning it off. To do this, do L2 + A, L2 + A, and then 
-        L2 + B.</li>
+        L2 + B on the dog's controller.</li>
         <li>Tap once, and then tap and hold the battery button on the dog to turn off the battery, and do the same for the controller. Then, take out the battery and go charge it for next time.</li>
     </ol>
 </body>
