@@ -10,7 +10,7 @@
     <h2>How to Connect to Dog Wired</h2>
     <ol>
         <li>Have the dog on the ground flat, turned on.</li>
-        <li>Plug in an HDMI cable and a keyboard and/or mouse into the right side on the Robot Dog's back. It is best to use a hub to connect the USB keyboard and mouse</li>
+        <li>Plug in an HDMI cable and a keyboard and/or mouse into the right side on the Robot Dog's back. It is best to use a hub to connect the USB keyboard and mouse.</li>
         <li>Open up a terminal and type "sudo ifconfig wlan0 up" and "sudo ifconfig wlan2 up" to turn on the dog's internet for computers to wirelessly connect to the dog.</li>
     </ol>
     <h2>Connect Wirelessly</h2>
