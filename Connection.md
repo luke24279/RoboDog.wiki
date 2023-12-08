@@ -29,7 +29,7 @@
     </ol>
 <ul>
         <li>EXAMPLE: Sending a file called "index.html" from the "Documents" folder to a raspberry pi with an IP address of 192.167.24.3.</li>
-        - First, you would type cd Documents, assuming that you change the directory as soon as you open command prompt. (Otherwise, you would click on the top bar in file explorer to highlight the directory, ctrl+c to copy, and right click on the command prompt to paste.)
+        - First, you would type cd Documents, assuming that you change the directory as soon as you open command prompt. (Otherwise, you would click on the top bar in file explorer to highlight the directory, ctrl+c to copy, and right click in the command prompt to paste.)
 <br>
         - Then, after pressing enter on the keyboard, you would type "pscp index.html pi@192.167.24.3/home/pi"
 <br>
