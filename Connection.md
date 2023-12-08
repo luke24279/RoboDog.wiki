@@ -13,7 +13,7 @@
         <li>Plug in an HDMI cable and a keyboard and/or mouse into the right side on the Robot Dog's back. It is best to use a USB hub to connect the keyboard and mouse.</li>
         <li>Open up a terminal and type "sudo ifconfig wlan0 up" and "sudo ifconfig wlan2 up" to turn on the dog's internet for computers to wirelessly connect to the dog.</li>
     </ol>
-    <h2>Connect Wirelessly</h2>
+    <h2>Connect Wirelessly using SSH</h2>
     <ol>
         <li>Use "PuTTy" to remote access one of the dogs.</li>
         <li>Type in the RoboDog's ip in the Host Name box.</li>
@@ -21,7 +21,11 @@
     </ol>
     <h2>Send File To Dog</h2>
     <ol>
-        <li>Type in "pscp filename pi@ip/home/pi"</li>
+        <li>In the command prompt on your windows machine, type in "pscp filename pi@ipAddress/home/pi" from the directory you want the file copied.</li>
+        <li>Example: Sending a file called "index.html" from the "Documents" folder to a raspberry pi with an ip address of 192.167.24.3.</li>
+        <dd>First, you would type cd Documents, assuming that you change the directory as soon as you open command prompt. (Otherwise, you would click on the top bar in file explorer to highlight the directory, ctrl+c to copy, and right click on the command prompt to paste.)</dd>
+        <dd>Then, after pressing enter on the keyboard, you would type "pscp index.html pi@192.167.24.3/home/pi"</dd>
+ </li>
     </ol>
 </body>
 </html>
