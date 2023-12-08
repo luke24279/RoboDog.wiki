@@ -19,7 +19,9 @@
         <li>Use "PuTTy" from the computer you want to use to access the dog.</li>
         <li>While in "PuTTy", type in the RoboDog's IP address in the "Host Name" box.</li>
         <li>When the connection is successful, login as pi, and the password is 123.</li>
-        - If it doesn't connect, either the internet isn't working, or you got the wrong IP address. If either of those isn't the case, ask the teacher for help.
+<ul>
+        If it doesn't connect, either the internet isn't working, or you got the wrong IP address. If either of those isn't the case, ask the teacher for help.
+</ul>
     </ol>
     <h2>Send File To Dog</h2>
     <ol>
