@@ -19,13 +19,8 @@
         <br>
         <li>Wifi
             <ul>
-                <li>Password: Tech2110$</li>
-            </ul>
-        </li>
-        <br>
-        <li>Network
-            <ul>
                 <li>Name: roboNet</li>
+                <li>Password: Tech2110$</li>
             </ul>
         </li>
         <br>
@@ -38,7 +33,7 @@
         <br>
         <li>Dog
             <ul>
-                <li>Username: unitree</li>
+                <li>Username: unitree (if that doesn't work, try "pi")</li>
                 <li>Password: 123</li>
             </ul>
         </li>
@@ -46,7 +41,7 @@
         <li>Email
             <ul>
                 <li>email: robodog@gmail.com</li>
-                <li>Password: P@ssw0rd</li>
+                <li>Password: P@ssw0rd (this password is incorrect)</li>
             </ul>
         </li>
         <br>
