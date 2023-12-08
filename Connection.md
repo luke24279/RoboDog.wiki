@@ -21,17 +21,19 @@
         <li>When the connection is successful, login as pi, and the password is 123.</li>
 <ul>
         <li>If it doesn't connect, either the internet isn't working, or you got the wrong IP address. If either of those isn't the case, ask the teacher for help.
-</ul>
+<ul>
     </ol>
     <h2>Send File To Dog</h2>
     <ol>
         <li>In the command prompt on your windows machine, type in "pscp filename pi@IPAddress/home/pi" from the directory you want the file copied.</li>
+<ul>
         <li>EXAMPLE: Sending a file called "index.html" from the "Documents" folder to a raspberry pi with an IP address of 192.167.24.3.</li>
         - First, you would type cd Documents, assuming that you change the directory as soon as you open command prompt. (Otherwise, you would click on the top bar in file explorer to highlight the directory, ctrl+c to copy, and right click on the command prompt to paste.)
 <br>
         - Then, after pressing enter on the keyboard, you would type "pscp index.html pi@192.167.24.3/home/pi"
 <br>
         - You should be able to see your file in the raspberry pi by typing "ls" in the terminal
+</ul>
     </ol>
 </body>
 </html>
