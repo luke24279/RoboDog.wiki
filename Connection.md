@@ -10,14 +10,14 @@
     <h2>How to Connect to Dog Wired</h2>
     <ol>
         <li>Have the dog on the ground flat, turned on.</li>
-        <li>Plug in an HDMI cable and a keyboard and mouse into the right side on the Robot Dog's back when standing over it. It is best to use a USB hub to connect the keyboard and mouse.</li>
-        <li>Open up a terminal and type "sudo ifconfig wlan0 up" and "sudo ifconfig wlan2 up" to turn on the dog's internet for computers to wirelessly connect to the dog.</li>
+        <li>Plug in an HDMI cable and a keyboard and mouse into the right side on the Robot Dog's back when standing over/behind it. It is best to use a USB hub to connect the keyboard and mouse.</li>
+        <li>Open up a terminal and type "sudo ifconfig wlan0 up" and "sudo ifconfig wlan2 up" to turn on the dog's internet for computers to connect to the dog remotely.</li>
     </ol>
-    <h2>Connect Wirelessly using SSH</h2>
+    <h2>Connect Remotely using SSH</h2>
     <ol>
-        <li>Type "ifconfig" in the terminal to see internet connections. You can find the dog's IP address there</li>
-        <li>Use "PuTTy" from the computer u want to use to access one of the dogs remotely.</li>
-        <li>In "PuTTy", type in the RoboDog's IP address in the "Host Name" box.</li>
+        <li>Type "ifconfig" in the terminal to see internet connections. You can find the dog's IP address there.</li>
+        <li>Use "PuTTy" from the computer you want to use to access the dog.</li>
+        <li>While in "PuTTy", type in the RoboDog's IP address in the "Host Name" box.</li>
         <li>When the connection is successful, login as pi, and the password is 123.</li>
         - If it doesn't connect, either the internet isn't working, or you got the wrong IP address. If either of those isn't the case, ask the teacher for help.
     </ol>
