@@ -16,7 +16,7 @@
        <a href="https://www.npmjs.com/package/@droneblocks/go1-js?activeTab=readme">Javascript Library for Go1 Robodog</a> <br>
     </ul>
     <ul>
-       <li>Check Microsoft Teams RoboDog group files for extra documentation</li>
+       <li>Check the Microsoft Teams RoboDog group files for extra documentation</li>
    </ul>
     
        
