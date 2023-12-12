@@ -15,10 +15,8 @@
        <a href="https://www.youtube.com/playlist?list=PLxQx8K02En6sgTLxZVxIUQAUF_95n6Xev">Playlist of Youtube videos for the RoboDog</a> <br>
        <a href="https://www.npmjs.com/package/@droneblocks/go1-js?activeTab=readme">Javascript Library for Go1 Robodog</a> <br>
     </ul>
+    <p>Check Microsoft Teams RoboDog group files for extra documentation</p>
+       
 
-    <h1>Other</h1>
-    <ul>
-       <li>Check Microsoft Teams RoboDog group files
-    </ul>
 </body>
 </html>
