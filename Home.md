@@ -7,6 +7,6 @@
 </head>
 <body>
     <h1>Home</h1>
-    <p>This is the Documentation for the Unitree Go1 Robot Dog that is being used in the RoboDog project.</p>
+    <p>This is the Documentation for the Unitree Go1 Robot Dog that is being used in class for the RoboDog project.</p>
 </body>
 </html>
