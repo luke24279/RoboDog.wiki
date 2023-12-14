@@ -18,7 +18,8 @@
         <li>Type "ifconfig" in the terminal to see internet connections. You can find the dog's IP address there.</li>
         <li>Open "PuTTy" from the computer you want to use to access the dog.</li>
         <li>While in "PuTTy", type in the RoboDog's IP address in the "Host Name" box.</li>
-        <li>When the connection is successful, login as pi, and the password is 123.</li>
+        <li>When the connection is successful, login with the information in the blue book for robodog documentation located in the back of the class. 
+            </li>
 <ul>
         <li>If it doesn't connect, either the internet isn't working, or you got the wrong IP address. If either of those isn't the case, ask the teacher for help.
         <li>The IP address of the dogs usually starts with 172.16.3.xxx, so if it doesn't, look again, check your connection, and ask for help.
